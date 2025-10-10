@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import SplashScreen from './pages/SplashScreen';
+import SplashScreen from './pages/Splashscreen';
 import HomePage from './pages/HomePage';
 import MakananPage from './pages/MakananPage';
 import MinumanPage from './pages/MinumanPage';
